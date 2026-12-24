@@ -1,0 +1,24 @@
+/* Shared Chart Card Styles */
+.chart-card {
+  background-color: var(--card-bg);
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  min-width: 0;
+}
+
+.chart-card h3 {
+  color: var(--heading-color);
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.chart-card .empty-state {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}

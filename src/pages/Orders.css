@@ -1,0 +1,10 @@
+/* Orders Page */
+.orders-page {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .orders-page {
+    overflow-x: auto;
+  }
+}

@@ -1,0 +1,15 @@
+/* Inventory Page */
+.inventory-page {
+  width: 100%;
+}
+
+/* Inventory Table */
+.inventory-page .table-card {
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .inventory-page {
+    overflow-x: auto;
+  }
+}

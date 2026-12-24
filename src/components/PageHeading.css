@@ -1,0 +1,15 @@
+/* Shared Page Headings */
+.page-heading {
+  margin-bottom: 25px;
+}
+
+.page-heading h2 {
+  font-size: 25px;
+  color: #1e1b4b;
+  margin-bottom: 5px;
+}
+
+.page-heading p {
+  color: #475569;
+  font-size: 14px;
+}

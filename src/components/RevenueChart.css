@@ -1,0 +1,21 @@
+/* Empty Chart State */
+.chart-card .empty-state {
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--text-color);
+}
+
+.chart-card .empty-state p {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.chart-card .empty-state span {
+  font-size: 13px;
+  color: #94A3B8;
+}

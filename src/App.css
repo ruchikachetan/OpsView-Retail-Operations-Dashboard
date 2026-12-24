@@ -1,0 +1,35 @@
+/* Main Dashboard Layout */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Main Section */
+.main-section {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Main Content */
+.main-content {
+  padding: 30px;
+}
+
+
+/* Tablet */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .main-content {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,27 @@
+/* Shared Search and Filter Controls */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filters input,
+.filters select {
+  padding: 11px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: white;
+  outline: none;
+}
+
+.filters input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.filters select:focus,
+.filters input:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.12);
+}
