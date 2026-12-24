@@ -6,9 +6,9 @@ A responsive retail operations dashboard built with React, TypeScript, and Recha
 
 OpsView is a frontend dashboard designed to provide retail managers with a centralized view of important business operations.
 
-It presents key performance indicators, interactive charts, order information, inventory status, and operational alerts in an organized interface.
+It presents key performance indicators, charts, order information, inventory status, and operational alerts in an organized interface.
 
-The project uses mock retail data to demonstrate how a real-world retail operations dashboard could work.
+The project uses local mock retail data to demonstrate how a real-world retail operations dashboard could work.
 
 ## 2. Business Problem
 
@@ -34,13 +34,13 @@ Retail store managers and operations managers.
 
 - **Dashboard Overview:** Displays important retail KPIs.
 - **Revenue Analytics:** Visualizes revenue trends.
-- **Order Management:** Presents order information and order statuses.
-- **Inventory Management:** Displays product and stock information.
+- **Orders:** Presents order information and order statuses.
+- **Inventory:** Displays product and stock information.
 - **Analytics:** Provides visual summaries of retail performance.
-- **Operational Alerts:** Displays alerts and supports marking alerts as read.
-- **Responsive Layout:** Supports desktop, tablet, and mobile screens.
-- **Loading and Empty States:** Provides feedback when content is loading or data is unavailable.
-- **Error Handling:** Includes error and retry interfaces where implemented.
+- **Operational Alerts:** Displays alerts and supports severity filtering, marking alerts as read, and resolving alerts.
+- **Alert Persistence:** Uses LocalStorage to retain alert read status.
+- **Responsive Layout:** Supports desktop, tablet, and mobile screen sizes.
+- **Data Visualization:** Uses Recharts to display retail information.
 - **Lazy Loading:** Loads dashboard pages and chart components separately.
 
 ## 4. Technology Stack
@@ -54,7 +54,7 @@ Retail store managers and operations managers.
 | React Router | Page navigation |
 | CSS | Styling and responsive layouts |
 | LocalStorage | Persistent alert read status |
-| Git and GitHub | Version control |
+| Git and GitHub | Version control and source code hosting |
 
 ## 5. Project Structure
 
@@ -72,6 +72,10 @@ OpsView-Retail-Operations-Dashboard/
 │   └── main.tsx
 │
 ├── docs/
+│   ├── Implementation-Documentation.md
+│   ├── Project-Requirements.md
+│   └── Testing-and-Validation.md
+│
 ├── screenshots/
 ├── index.html
 ├── package.json
@@ -138,31 +142,37 @@ The project includes several frontend optimization practices:
 - Lazy loading for dashboard chart components.
 - Reusable React components.
 - Responsive CSS layouts.
-- Reduced unnecessary animation.
+- Separate vendor chunks for React and Recharts.
 - Production build verification.
 - Lighthouse performance and accessibility evaluation.
 
+Note: Lighthouse measurements can vary between test runs. Comprehensive manual keyboard navigation testing remains pending.
+
 ## 9. Data and Limitations
 
-- The dashboard currently uses mock retail data.
-- It does not connect to a live retail database or backend API.
+- The dashboard currently uses local mock retail data.
+- It does not connect to a live retail database, backend, or REST API.
 - Dashboard figures are demonstration data and should not be treated as actual business results.
+- Alert read status is stored locally in the browser.
 - Authentication and role-based access are outside the current project scope.
+- Advanced order and inventory search and filtering are not implemented.
 
 ## 10. Future Improvements
 
 - Integrate a backend API and live retail database.
 - Add authentication and role-based access.
 - Support real-time inventory and order updates.
+- Introduce order and inventory search and filtering.
 - Introduce date-based reporting and advanced analytics.
 - Add automated component and integration tests.
 - Improve monitoring and performance measurement.
+- Complete comprehensive keyboard accessibility testing.
 
 ## 11. Project Objective
 
 This project was developed as part of the Arrowstack Frontend Development Internship.
 
-The objective was to demonstrate practical frontend development skills through a responsive, reusable, accessible, and performance-conscious retail operations dashboard.
+The objective was to demonstrate practical frontend development skills through a responsive, reusable, and performance-conscious retail operations dashboard.
 
 ---
 
