@@ -19,9 +19,11 @@ Managing these activities separately can make it difficult to identify problems 
 OpsView addresses this problem by presenting important operational information in a single dashboard.
 
 ### Primary Stakeholder
+
 Retail store managers and operations managers.
 
 ### Decisions Supported
+
 - Monitor overall business performance.
 - Identify pending orders.
 - Review inventory availability.
@@ -57,7 +59,7 @@ Retail store managers and operations managers.
 ## 5. Project Structure
 
 ```text
-opsview-dashboard/
+OpsView-Retail-Operations-Dashboard/
 │
 ├── public/
 ├── src/
@@ -69,6 +71,8 @@ opsview-dashboard/
 │   ├── App.css
 │   └── main.tsx
 │
+├── docs/
+├── screenshots/
 ├── index.html
 ├── package.json
 ├── tsconfig.json
@@ -87,13 +91,13 @@ opsview-dashboard/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ruchikachetan/OpsView-Retail-Operations-Dashboard.git
 ```
 
 ### Step 2: Navigate to the project directory
 
 ```bash
-cd opsview-dashboard
+cd OpsView-Retail-Operations-Dashboard
 ```
 
 ### Step 3: Install dependencies
@@ -164,4 +168,4 @@ The objective was to demonstrate practical frontend development skills through a
 
 **Project:** OpsView – Retail Operations Dashboard  
 **Internship:** Arrowstack Frontend Development Internship  
-**Technology:** React, TypeScript, Vite, Recharts
+**Technology:** React, TypeScript, Vite, Recharts.
